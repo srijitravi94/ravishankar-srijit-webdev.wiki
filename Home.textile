@@ -4,7 +4,7 @@
 
 <h2>GET STARTED WITH THIS REPOSITORY</h2>
 
-     This repository is a part of coursework for CS 5610 - Web Development at Northeastern University under <a href="https://github.com/jannunzi" target="_blank">Prof. Jose Annunziato</a>. The goal of this course is to develop single page applications using MEAN Stack.
+     This repository is a part of coursework for CS 5610 - Web Development at Northeastern University under <a href="https://github.com/jannunzi">Prof. Jose Annunziato</a>. The goal of this course is to develop single page applications using MEAN Stack.
 
 <h2>RESOURCES</h2> 
      <ul>
