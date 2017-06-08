@@ -1,10 +1,13 @@
 <h1>Bon Appetit</h1>
 <ul>
      <li><a href="https://ravishankar-srijit-webdev.herokuapp.com/project/index.html#/">Project Homepage</a>
-         Search for a location and click the desired location. For example : Boston, Seattle, Dallas etc...<br><br>
+         Search for a location. For example : Boston, Seattle, Dallas etc...<br><br>
+     <li><a href="https://ravishankar-srijit-webdev.herokuapp.com/project/index.html#/search/boston">Search Results for location</a>
+         Search results for the location. Click on the desired location to view more about the place<br><br>
      <li><a href="https://ravishankar-srijit-webdev.herokuapp.com/project/index.html#/Boston/289">Collections Page</a>
         Click on any of the collections to view the list of restaurants under the collections in a particular city. Also you can search for a restaurant in the selected city. For example : Boston Grill, Domino's etc...<br><br>
-     <li><a href="https://ravishankar-srijit-webdev.herokuapp.com/project/index.html#/Boston/289/restaurants/search/boston%20grill">Search Results</a>
+     <li><a href="https://ravishankar-srijit-webdev.herokuapp.com/project/index.html#/Boston/289/restaurants/search/boston%20grill">Search Results for restaurants</a>
          Displays a list of restaurants according to the search text with a brief overview of where it is located.<br><br>
      <li><a href="https://ravishankar-srijit-webdev.herokuapp.com/project/index.html#/Boston/289/restaurant/16794416">Restaurant Details</a>
          Displays the restaurant details, where it is located, user ratings, menu, price for two, famous cuisines etc...<br><br>    
+</ul>
