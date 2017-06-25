@@ -8,8 +8,8 @@
 
 <h2>RESOURCES</h2> 
      <ul>
-        <li><a href="http://ravishankar-srijit-webdev.herokuapp.com/">Homepage</a>
-        <li><a href="http://ravishankar-srijit-webdev.herokuapp.com/assignment">Assignments</a>
-        <li><a href="http://ravishankar-srijit-webdev.herokuapp.com/project">Project</a>
+        <li><a href="https://ravishankar-srijit-webdev.herokuapp.com/">Homepage</a>
+        <li><a href="https://ravishankar-srijit-webdev.herokuapp.com/assignment">Assignments</a>
+        <li><a href="https://bon-appetite.herokuapp.com/#/">Project</a>
      </ul>
 
